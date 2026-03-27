@@ -1,0 +1,13 @@
+{
+  "name": "mini-gemini-agent",
+  "version": "1.0.0",
+  "description": "A lightweight AI coding agent powered by Gemini",
+  "main": "agent.js",
+  "type": "module",
+  "scripts": {
+    "start": "node agent.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0"
+  }
+}
